@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>大飞机冲锋</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <main class="game-shell">
+        <section class="game-area">
+            <canvas id="gameCanvas" width="360" height="640" aria-label="大飞机游戏画面"></canvas>
+            <div id="overlay" class="overlay">
+                <h1>大飞机冲锋</h1>
+                <p id="overlayText">按 Enter 开始</p>
+                <button id="startButton" type="button">开始游戏</button>
+            </div>
+        </section>
+
+        <aside class="info-panel" aria-label="游戏信息">
+            <div class="stat">
+                <span>分数</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+                <span>等级</span>
+                <strong id="level">1</strong>
+            </div>
+            <div class="stat">
+                <span>生命</span>
+                <strong id="lives">3</strong>
+            </div>
+
+            <div class="controls">
+                <p class="label">操作</p>
+                <p><kbd>←</kbd><kbd>→</kbd>移动</p>
+                <p><kbd>Space</kbd>开火</p>
+                <p><kbd>P</kbd>暂停</p>
+                <p><kbd>Enter</kbd>开始 / 重开</p>
+            </div>
+        </aside>
+    </main>
+
+    <script src="./game.js"></script>
+</body>
+
+</html>
